@@ -1,0 +1,21 @@
+{
+    "name": "muhammad-ali/kata09-checkout",
+    "description": "CodeKata 09: Back to the Checkout - a supermarket checkout with pluggable pricing rules.",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.2"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5"
+    },
+    "autoload": {
+        "psr-4": { "Kata\\Checkout\\": "src/" }
+    },
+    "autoload-dev": {
+        "psr-4": { "Kata\\Checkout\\Tests\\": "tests/" }
+    },
+    "scripts": {
+        "test": "phpunit"
+    }
+}
